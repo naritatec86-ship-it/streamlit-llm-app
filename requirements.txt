@@ -1,0 +1,6 @@
+@"
+streamlit
+python-dotenv
+langchain
+langchain-openai
+"@ | Set-Content requirements.txt -Encoding UTF8
